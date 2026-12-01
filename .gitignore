@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+__pycache__/
+*.sqlite
+*.sqlite-*
+*.db
+*.mp3
+private/
+.env
+*secrets*.json
+publish/
