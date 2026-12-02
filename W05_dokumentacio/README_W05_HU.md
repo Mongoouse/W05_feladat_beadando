@@ -111,11 +111,10 @@ Sikerességi arány: 5 / (5 + 2 + 1) = **62,5%**. A **B felhasználó** ugyanerr
 |---|---|---|---|---|
 | T1 | Ismert 10 rekordos adathalmaz | A-ként belépve 2026-10-01 – 2026-12-31, havi | A fenti táblázat számai | `T1_*` xUnit tesztek, [1. kép](kepernyokepek/1_A_felhasznalo_havi.png) |
 | T2 | Dátumszűrő frissít | Bontás havi → heti, időszak módosítása | Új kérés, a diagram és a kártyák újratöltés nélkül frissülnek | [2. kép](kepernyokepek/2_A_felhasznalo_heti.png) |
-| T3 | Más felhasználó adata | B-ként belépve ugyanaz az időszak | Csak B 3 rekordja; nincs paraméter A adataihoz | `T3_*` xUnit tesztek, [5. kép](kepernyokepek/5_B_felhasznalo_havi.png) |
+| T3 | Más felhasználó adata | B-ként belépve ugyanaz az időszak | Csak B 3 rekordja; nincs paraméter A adataihoz | `T3_*` xUnit tesztek, [3. kép](kepernyokepek/3_B_felhasznalo_havi.png) |
 | T4 | Hibás kérés | `from` > `to`, rossz formátum, `groupBy=year` | 400 + magyar hibaüzenet; a felület kérés nélkül jelzi | `T4_*` xUnit tesztek, [4. kép](kepernyokepek/4_hibas_datum.png) |
 | T5 | Belépés nélkül | `GET /api/stats/meetings` süti nélkül | 401 | Swagger / curl |
-| T6 | Üres időszak | 2026. szeptember | 200, nullás kártyák, „nincs megbeszélésed” üzenet | `T6_*` xUnit tesztek, [3. kép](kepernyokepek/3_ures_idoszak.png) |
-| T7 | Hónap- és időzóna-határ | 8. rekord (UTC nov. 30. 23:30) | A decemberi oszlopba kerül | `T7_*` xUnit teszt |
+| T6 | Üres időszak | 2026. szeptember | 200, nullás kártyák, „nincs megbeszélésed” üzenet | `T6_*` xUnit tesztek |
 
 ## Módosított és új fájlok
 
